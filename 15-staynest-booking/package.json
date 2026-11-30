@@ -1,0 +1,7 @@
+{
+  "name": "15-staynest-booking",
+  "version": "1.0.0",
+  "description": "Short-Term Property Rental & Listing Platform (Blueprint #79)",
+  "scripts": { "test": "node --test tests/staynest.test.js" },
+  "license": "MIT"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "17-estateledger-pms",
+  "version": "1.0.0",
+  "description": "Multi-Unit Lease, Tenant & Maintenance Manager (Blueprint #88)",
+  "scripts": { "test": "node --test tests/estateledger.test.js" },
+  "license": "MIT"
+}

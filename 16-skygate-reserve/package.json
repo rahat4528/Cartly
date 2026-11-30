@@ -1,0 +1,7 @@
+{
+  "name": "16-skygate-reserve",
+  "version": "1.0.0",
+  "description": "Airline Seat Search & Flight Reservation Engine (Blueprint #80)",
+  "scripts": { "test": "node --test tests/skygate.test.js" },
+  "license": "MIT"
+}

@@ -33,6 +33,9 @@ Every application is engineered with its own dedicated frontend, backend, databa
 | 12 | [`12-flight-booking-system`](./12-flight-booking-system/) | Flight Booking System | Demonstration Travel Booking | Next.js, Express/TypeScript, PostgreSQL, Prisma, Redis | Completed | [Docs](./12-flight-booking-system/docs/) |
 | 13 | [`13-bazaarmesh-multivendor`](./13-bazaarmesh-multivendor/) | BazaarMesh Multi-Vendor Hub | Federated Multi-Seller Commerce | Node.js, Express, Multi-Vendor Split Engine, RBAC | Completed | [Docs](./13-bazaarmesh-multivendor/README.md) |
 | 14 | [`14-voguelens-ar`](./14-voguelens-ar/) | VogueLens AR | Virtual Try-On Storefront | WebGL, AR Pose Anchors, Dynamic Scaling, Cart Flow | Completed | [Docs](./14-voguelens-ar/README.md) |
+| 15 | [`15-staynest-booking`](./15-staynest-booking/) | StayNest Booking | Short-Term Rental Marketplace | Node.js, Date Calendar Conflict Engine, Pricing Rules | Completed | [Docs](./15-staynest-booking/README.md) |
+| 16 | [`16-skygate-reserve`](./16-skygate-reserve/) | SkyGate Reserve | Airline Flight Reservation | Node.js, Atomic Seat Locking, PNR Issuance | Completed | [Docs](./16-skygate-reserve/README.md) |
+| 17 | [`17-estateledger-pms`](./17-estateledger-pms/) | EstateLedger PMS | Property Management System | Node.js, Lease Agreements, Rent Billing, Maintenance | Completed | [Docs](./17-estateledger-pms/README.md) |
 
 ---
 
@@ -56,6 +59,9 @@ All projects are hosted in the unified monorepo with dedicated directories. Clou
 | 12 | Flight Booking System | [GitHub Code](https://github.com/rahat4528/Cartly/tree/main/12-flight-booking-system) | **Not Deployed** | **Not Deployed** | Local Containerized / Ready |
 | 13 | BazaarMesh Multi-Vendor | [GitHub Code](https://github.com/rahat4528/Cartly/tree/main/13-bazaarmesh-multivendor) | **Not Deployed** | **Not Deployed** | Local Containerized / Ready |
 | 14 | VogueLens AR | [GitHub Code](https://github.com/rahat4528/Cartly/tree/main/14-voguelens-ar) | **Not Deployed** | **Not Deployed** | Local Containerized / Ready |
+| 15 | StayNest Booking | [GitHub Code](https://github.com/rahat4528/Cartly/tree/main/15-staynest-booking) | **Not Deployed** | **Not Deployed** | Local Containerized / Ready |
+| 16 | SkyGate Reserve | [GitHub Code](https://github.com/rahat4528/Cartly/tree/main/16-skygate-reserve) | **Not Deployed** | **Not Deployed** | Local Containerized / Ready |
+| 17 | EstateLedger PMS | [GitHub Code](https://github.com/rahat4528/Cartly/tree/main/17-estateledger-pms) | **Not Deployed** | **Not Deployed** | Local Containerized / Ready |
 
 ---
 
