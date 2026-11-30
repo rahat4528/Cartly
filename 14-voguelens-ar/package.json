@@ -1,0 +1,12 @@
+{
+  "name": "14-voguelens-ar",
+  "version": "1.0.0",
+  "description": "Virtual Try-On Apparel Storefront (Blueprint #68)",
+  "main": "server.js",
+  "scripts": {
+    "test": "node --test tests/voguelens.test.js"
+  },
+  "keywords": ["ar", "virtual-try-on", "fashion", "ecommerce"],
+  "author": "Mahamudol Hasan Rahat",
+  "license": "MIT"
+}

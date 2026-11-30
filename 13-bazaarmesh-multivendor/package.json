@@ -1,0 +1,18 @@
+{
+  "name": "13-bazaarmesh-multivendor",
+  "version": "1.0.0",
+  "description": "Federated Multi-Seller Commerce Hub (Blueprint #67)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/bazaarmesh.test.js"
+  },
+  "keywords": ["multivendor", "ecommerce", "split-checkout", "rbac"],
+  "author": "Mahamudol Hasan Rahat",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "bcryptjs": "^2.4.3"
+  }
+}
